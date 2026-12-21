@@ -1,113 +1,89 @@
 <div align="center">
 
-<img src="assets/hextech-header.svg" width="100%" alt="Neon industrial Hextech-inspired header" />
-
-# ADARSH N.
-### PRODUCT DESIGNER · DEVELOPER · AI EXPLORER
-
-Designing useful digital experiences. Building the systems behind them.
+<img src="./hextech-header.svg" width="100%" alt="Adarsh N — profile header" />
 
 [Portfolio](https://portflio-adarshn.vercel.app) · [LinkedIn](https://www.linkedin.com/in/adarsh-n-351961244) · [GitHub](https://github.com/aadhugithub)
 
 </div>
 
----
+## ABOUT
 
-##  ⟡  FIELD NOTES
+I'm a product designer working across **EdTech, industrial automation, and AI-powered products**.
 
-I'm a product designer working across **EdTech, industrial automation, and AI-driven experiences**. I move between product thinking, interface design, and implementation — turning complex workflows into clear, usable products.
+My work sits between understanding people, shaping product experiences, and bringing interfaces to life with code. I care about making complex workflows feel clear, useful, and considered.
 
-Currently exploring the space where **design systems, frontend engineering, and AI interfaces** meet.
+**Currently exploring:** AI interfaces · Design systems · Frontend development
 
----
-
-##  ⟡  THE WORKSHOP
-
-| DESIGN | BUILD | EXPERIMENT |
-|:---|:---|:---|
-| Product thinking | React · JavaScript | LLMs · AI interfaces |
-| UX research | Tailwind CSS | A2UI · AG-UI |
-| Interaction design | Python · Django REST | Local model workflows |
-| Prototyping | Supabase · Vite | Human-centered AI |
-
----
-
-##  ⟡  SELECTED BUILDS
-
-> Replace the sample slots below with your strongest public repositories.
+## SELECTED BUILDS
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 01 / PROJECT NAME
-A short, outcome-focused description of the problem and what you built.
+### AI Document Summarizer
 
-`React` `Tailwind` `API`
+An AI-focused project exploring document understanding and summarisation.
 
-[Repository ↗](https://github.com/aadhugithub)
+[View repository ↗](https://github.com/aadhugithub/AI-document-summarizer-)
 
 </td>
 <td width="50%" valign="top">
 
-### 02 / PROJECT NAME
-A short description that explains the product, your role, and the key result.
+### Kanban Board
 
-`Python` `Django` `AI`
+A task and workflow interface built around organising work visually.
 
-[Repository ↗](https://github.com/aadhugithub)
+[View repository ↗](https://github.com/aadhugithub/Kanban_board)
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
-### 03 / PROJECT NAME
-Describe a meaningful design or engineering experiment in one or two lines.
+### Resume Builder
 
-`UX` `Prototype` `Figma`
+A project focused on creating and presenting resume content.
 
-[Repository ↗](https://github.com/aadhugithub)
+[View repository ↗](https://github.com/aadhugithub/Resume-builder)
 
 </td>
 <td width="50%" valign="top">
 
-### 04 / PROJECT NAME
-Showcase another project that demonstrates a different strength.
+### Portfolio
 
-`JavaScript` `Frontend`
+A personal space for selected product and design work.
 
-[Repository ↗](https://github.com/aadhugithub)
+[View repository ↗](https://github.com/aadhugithub/Portflio) · [Live portfolio ↗](https://portflio-adarshn.vercel.app)
 
 </td>
 </tr>
 </table>
 
----
-
-##  ⟡  SIGNAL / ACTIVITY
+## TECH STACK
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=aadhugithub&show_icons=true&hide_border=true&bg_color=0B1014&title_color=58F0D2&text_color=C8D4D2&icon_color=BD78FF" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aadhugithub&layout=compact&hide_border=true&bg_color=0B1014&title_color=58F0D2&text_color=C8D4D2" alt="Most used languages" />
-
-<img src="https://streak-stats.demolab.com?user=aadhugithub&hide_border=true&background=0B1014&ring=58F0D2&fire=FF5C8A&currStreakLabel=C8D4D2&sideLabels=C8D4D2&dates=89999A" alt="Contribution streak" />
+<img src="./tech-stack.webp" width="100%" alt="Technology stack and tools" />
 
 </div>
 
----
+## WHAT I'M EXPLORING
 
-##  ⟡  OPEN CHANNEL
+- Product experiences that make complex workflows easier to understand.
+- AI-first interfaces and human-centred AI interactions.
+- Frontend development and turning prototypes into working products.
+
+## OPEN CHANNEL
 
 Have an interesting product, design, or AI problem to explore?
 
 <div align="center">
 
-[PORTFOLIO](https://portflio-adarshn.vercel.app)  ·  [LINKEDIN](https://www.linkedin.com/in/adarsh-n-351961244)
+**[EXPLORE MY WORK ↗](https://portflio-adarshn.vercel.app)**
 
-</div>
+[LinkedIn](https://www.linkedin.com/in/adarsh-n-351961244) · [GitHub](https://github.com/aadhugithub)
 
-<div align="center">
 <sub>BUILT WITH CURIOSITY · DESIGNED WITH INTENT</sub>
+
 </div>
