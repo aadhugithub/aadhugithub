@@ -1,9 +1,19 @@
 <div align="center">
   <img src="./profile-banner.png" width="100%" alt="Adarsh N. — Product Designer, Developer and AI Explorer" />
   <br />
-  <a href="https://portflio-adarshn.vercel.app">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/adarsh-n-351961244">LinkedIn</a> ·
-  <a href="https://github.com/aadhugithub">GitHub</a>
+<div align="center">
+
+<a href="https://portflio-adarshn.vercel.app">
+  <img src="https://img.shields.io/badge/PORTFOLIO-58F0D2?style=for-the-badge&labelColor=101923" alt="Portfolio"/>
+</a>
+<a href="https://www.linkedin.com/in/adarsh-n-351961244">
+  <img src="https://img.shields.io/badge/LINKEDIN-58F0D2?style=for-the-badge&labelColor=101923" alt="LinkedIn"/>
+</a>
+<a href="https://github.com/aadhugithub">
+  <img src="https://img.shields.io/badge/GITHUB-58F0D2?style=for-the-badge&labelColor=101923" alt="GitHub"/>
+</a>
+
+</div>
 </div>
 
 ---
@@ -54,52 +64,89 @@ I move between understanding people, shaping product experiences, and bringing i
 
 ### Product & visual design
 
+## TECH STACK
+
+### Product & Visual Design
+
 <p>
-  <img height="36" alt="Figma" src="https://cdn.simpleicons.org/figma/F24E1E" />
-  &nbsp;
-  <img height="36" alt="Adobe Photoshop" src="https://cdn.simpleicons.org/adobephotoshop/31A8FF" />
+  <a href="https://www.figma.com/">
+    <img src="https://img.shields.io/badge/Figma-181818?style=for-the-badge&logo=figma&logoColor=F24E1E" alt="Figma"/>
+  </a>
+  <a href="https://www.adobe.com/products/photoshop.html">
+    <img src="https://img.shields.io/badge/Photoshop-181818?style=for-the-badge&logo=adobephotoshop&logoColor=31A8FF" alt="Adobe Photoshop"/>
+  </a>
 </p>
 
 ### Frontend
 
 <p>
-  <img height="36" alt="HTML5" src="https://cdn.simpleicons.org/html5/E34F26" />
-  &nbsp;
-  <img height="36" alt="CSS3" src="https://cdn.simpleicons.org/css/1572B6" />
-  &nbsp;
-  <img height="36" alt="JavaScript" src="https://cdn.simpleicons.org/javascript/F7DF1E" />
-  &nbsp;
-  <img height="36" alt="React" src="https://cdn.simpleicons.org/react/61DAFB" />
-  &nbsp;
-  <img height="36" alt="Tailwind CSS" src="https://cdn.simpleicons.org/tailwindcss/06B6D4" />
-  &nbsp;
-  <img height="36" alt="Vite" src="https://cdn.simpleicons.org/vite/646CFF" />
-  &nbsp;
-  <img height="36" alt="Material UI" src="https://cdn.simpleicons.org/mui/007FFF" />
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
+    <img src="https://img.shields.io/badge/HTML5-181818?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5"/>
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
+    <img src="https://img.shields.io/badge/CSS3-181818?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3"/>
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
+    <img src="https://img.shields.io/badge/JavaScript-181818?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
+  </a>
+  <a href="https://react.dev/">
+    <img src="https://img.shields.io/badge/React-181818?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  </a>
+  <a href="https://tailwindcss.com/">
+    <img src="https://img.shields.io/badge/Tailwind_CSS-181818?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS"/>
+  </a>
+  <a href="https://vite.dev/">
+    <img src="https://img.shields.io/badge/Vite-181818?style=for-the-badge&logo=vite&logoColor=646CFF" alt="Vite"/>
+  </a>
+  <a href="https://mui.com/">
+    <img src="https://img.shields.io/badge/Material_UI-181818?style=for-the-badge&logo=mui&logoColor=007FFF" alt="Material UI"/>
+  </a>
 </p>
 
-### Backend & tools
+### Backend & Tools
 
 <p>
-  <img height="36" alt="Python" src="https://cdn.simpleicons.org/python/3776AB" />
-  &nbsp;
-  <img height="36" alt="Django" src="https://cdn.simpleicons.org/django/092E20" />
-  &nbsp;
-  <img height="36" alt="Supabase" src="https://cdn.simpleicons.org/supabase/3FCF8E" />
-  &nbsp;
-  <img height="36" alt="Git" src="https://cdn.simpleicons.org/git/F05032" />
-  &nbsp;
-  <img height="36" alt="GitHub" src="https://cdn.simpleicons.org/github/FFFFFF" />
-  &nbsp;
-  <img height="36" alt="Visual Studio Code" src="https://cdn.simpleicons.org/visualstudiocode/007ACC" />
+  <a href="https://www.python.org/">
+    <img src="https://img.shields.io/badge/Python-181818?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python"/>
+  </a>
+  <a href="https://www.djangoproject.com/">
+    <img src="https://img.shields.io/badge/Django-181818?style=for-the-badge&logo=django&logoColor=44B78B" alt="Django"/>
+  </a>
+  <a href="https://supabase.com/">
+    <img src="https://img.shields.io/badge/Supabase-181818?style=for-the-badge&logo=supabase&logoColor=3FCF8E" alt="Supabase"/>
+  </a>
+  <a href="https://git-scm.com/">
+    <img src="https://img.shields.io/badge/Git-181818?style=for-the-badge&logo=git&logoColor=F05032" alt="Git"/>
+  </a>
+  <a href="https://github.com/">
+    <img src="https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
+  </a>
+  <a href="https://code.visualstudio.com/">
+    <img src="https://img.shields.io/badge/VS_Code-181818?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" alt="Visual Studio Code"/>
+  </a>
+  <a href="https://www.postman.com/">
+    <img src="https://img.shields.io/badge/Postman-181818?style=for-the-badge&logo=postman&logoColor=FF6C37" alt="Postman"/>
+  </a>
+  <a href="https://n8n.io/">
+    <img src="https://img.shields.io/badge/n8n-181818?style=for-the-badge&logo=n8n&logoColor=EA4B71" alt="n8n"/>
+  </a>
 </p>
 
-### AI exploration
+### AI & Automation
 
 <p>
-  <img height="36" alt="OpenAI" src="https://cdn.simpleicons.org/openai/FFFFFF" />
-  &nbsp;
-  <img height="36" alt="Ollama" src="https://cdn.simpleicons.org/ollama/FFFFFF" />
+  <a href="https://modelcontextprotocol.io/">
+    <img src="https://img.shields.io/badge/MCP-181818?style=for-the-badge&logo=modelcontextprotocol&logoColor=FFFFFF" alt="Model Context Protocol"/>
+  </a>
+  <a href="https://docs.anthropic.com/en/docs/claude-code">
+    <img src="https://img.shields.io/badge/Claude_Code-181818?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude Code"/>
+  </a>
+  <a href="https://openai.com/codex/">
+    <img src="https://img.shields.io/badge/Codex-181818?style=for-the-badge&logo=openai&logoColor=FFFFFF" alt="OpenAI Codex"/>
+  </a>
+  <a href="https://huggingface.co/">
+    <img src="https://img.shields.io/badge/Hugging_Face-181818?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face"/>
+  </a>
 </p>
 
 **Exploring:** LLM workflows · A2UI · AG-UI · Human-centred AI
@@ -114,11 +161,15 @@ I move between understanding people, shaping product experiences, and bringing i
 
 Have an interesting product, design, or AI problem to explore?
 
-<div align="center">
-  <a href="https://portflio-adarshn.vercel.app"><strong>EXPLORE MY WORK ↗</strong></a>
-  <br /><br />
-  <a href="https://www.linkedin.com/in/adarsh-n-351961244">LinkedIn</a> ·
-  <a href="https://github.com/aadhugithub">GitHub</a>
-  <br /><br />
-  <sub>BUILT WITH CURIOSITY · DESIGNED WITH INTENT</sub>
+<p align="center">
+  <a href="https://portflio-adarshn.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Design_Work-58F0D2?style=for-the-badge&labelColor=101923" alt="Portfolio"/>
+  </a>
+  <a href="https://www.linkedin.com/in/adarsh-n-351961244">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&labelColor=101923" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/aadhugithub">
+    <img src="https://img.shields.io/badge/GitHub-Explore-FFFFFF?style=for-the-badge&labelColor=101923" alt="GitHub"/>
+  </a>
+</p>
 </div>
