@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./hextech-header.svg" width="100%" alt="Adarsh N — profile header" />
+<img src="./tech-stack.webp" width="100%" alt="Adarsh N — profile header" />
 
 [Portfolio](https://portflio-adarshn.vercel.app) · [LinkedIn](https://www.linkedin.com/in/adarsh-n-351961244) · [GitHub](https://github.com/aadhugithub)
 
